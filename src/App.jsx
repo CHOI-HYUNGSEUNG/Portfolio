@@ -1,29 +1,38 @@
+import { useEffect } from 'react';
 import Header from './components/Header.jsx';
-import Hero from './components/Hero.jsx';
+import Cover from './components/Cover.jsx';
 import Projects from './components/Projects.jsx';
 import About from './components/About.jsx';
-import Contact from './components/Contact.jsx';
 import Skills from './components/Skills.jsx';
-import Archiving from './components/Archiving.jsx';
 import Career from './components/Career.jsx';
 import { projects } from './data/projects.js';
 
 export default function App() {
+  useEffect(() => {
+    const scrollArea = document.querySelector('.portfolio-pages');
+    const sections = document.querySelectorAll('.portfolio-pages > .page-section');
+    if (!scrollArea || sections.length === 0) return undefined;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle('is-active', entry.isIntersecting);
+      });
+    }, { root: scrollArea, threshold: 0.25 });
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <>
       <Header />
-      <main>
-        <Hero />
+      <main className="portfolio-pages">
+        <Cover />
         <About />
         <Skills />
-        <Archiving />
-        <Projects projects={projects} />
         <Career />
-        <Contact />
+        <Projects projects={projects} />
       </main>
-      <footer className="site-footer">
-        <p>© {new Date().getFullYear()} Your Name</p>
-      </footer>
     </>
   );
 }
