@@ -12,7 +12,7 @@ export const projects = [
     tags: ['React', 'Vite', 'FastAPI', 'PostgreSQL', 'LLM', 'OpenAI'],
     githubUrl: 'https://github.com/CHOI-HYUNGSEUNG/Drewary',
     demoUrl: 'https://drawry-frontend.onrender.com/',
-    imageUrl: '/projects/images/Drewary.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/images/Drewary.png`,
     imageFit: 'contain',
     pdfUrl: '',
   },
@@ -26,9 +26,9 @@ export const projects = [
     tags: ['YOLO', 'Streamlit'],
     githubUrl: 'https://github.com/CHOI-HYUNGSEUNG/SkinCare_Project',
     demoUrl: 'https://skincareproject.streamlit.app/',
-    imageUrl: '/projects/images/Skincare_Project.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/images/Skincare_Project.png`,
     imageFit: 'contain',
-    pdfUrl: '/projects/pdf_files/SkinCare_Project_report.pdf',
+    pdfUrl: `${import.meta.env.BASE_URL}projects/pdf_files/SkinCare_Project_report.pdf`,
   },
 
   {
@@ -40,9 +40,9 @@ export const projects = [
     tags: ['Python', 'Flask'],
     githubUrl: 'https://github.com/CHOI-HYUNGSEUNG/story',
     demoUrl: 'https://flask-story-1-0.onrender.com/',
-    imageUrl: '/projects/images/Story.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/images/Story.png`,
     imageFit: 'contain',
-    pdfUrl: '/projects/pdf_files/5tory_report.pdf',
+    pdfUrl: `${import.meta.env.BASE_URL}projects/pdf_files/5tory_report.pdf`,
   },
 
   {
