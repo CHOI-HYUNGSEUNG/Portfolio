@@ -3,7 +3,6 @@ export default function Projects({ projects }) {
     <section className="section page-section projects-section" id="projects">
       <div className="section-heading">
         <h2>Projects</h2>
-        <p className="eyebrow">FEATURED PROJECTS</p>
       </div>
       <div className="project-scroll" aria-label="Projects, scroll to browse one project at a time" tabIndex={0}>
         {projects.map((project) => {
@@ -26,14 +25,14 @@ export default function Projects({ projects }) {
               <h3>{project.title}</h3>
               <p className="project-description">{project.description}</p>
               <div className="project-role">
-                <span>MY ROLE</span>
+                <span>담당 역할</span>
                 {responsibilities.length > 0
                   ? <ul>{responsibilities.map((item) => <li key={item}>{item}</li>)}</ul>
                   : <p>담당한 일과 기여 내용을 입력해 주세요.</p>}
               </div>
               {project.keyFeatures?.length > 0 && <div className="project-features">
-                <span>KEY FEATURES</span>
-                <p>{project.keyFeatures.join(' · ')}</p>
+                <span>주요 기능</span>
+                <p>{project.keyFeatures.join(', ')}</p>
               </div>}
               <ul className="tag-list">
                 {project.tags.map((tag) => <li key={tag}>{tag}</li>)}

@@ -1,7 +1,7 @@
 export default function Career() {
   return (
     <section className="section page-section experience-section" id="career">
-      <div className="section-heading"><h2>Experience</h2><p className="eyebrow">EDUCATION &amp; EXPERIENCE</p></div>
+      <div className="section-heading"><h2>Experience</h2></div>
       <div className="experience-list">
         <article className="career-card">
           <div className="career-date">2026.08 — 2027.01 (예정)</div>
