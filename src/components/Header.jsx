@@ -18,9 +18,9 @@ export default function Header() {
 
   return (
     <header className={`site-header${hidden ? ' is-hidden' : ''}`}>
-      <a className="wordmark" href="#home">최형승</a>
+      <a className="wordmark" href="#home"><span className="wordmark-family">Choi </span>Hyungseung <span className="wordmark-accent">Portfolio</span></a>
       <nav aria-label="주요 메뉴">
-        <a href="#home">Home</a>
+        <a className="nav-home" href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#career">Experience</a>
