@@ -14,7 +14,7 @@ export const projects = [
     demoUrl: 'https://drawry-frontend.onrender.com/',
     imageUrl: `${import.meta.env.BASE_URL}projects/images/Drewary.png`,
     imageFit: 'contain',
-    pdfUrl: '${import.meta.env.BASE_URL}projects/pdf_files/Drewary_report.pdf',
+    pdfUrl: `${import.meta.env.BASE_URL}projects/pdf_files/Drewary_report.pdf`,
   },
   // 피부종양분석
   {
