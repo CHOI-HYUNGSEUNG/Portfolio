@@ -4,7 +4,7 @@ export const projects = [
   {
     title: 'Drewary',
     type: '팀 프로젝트 · 2026',
-    description: '사용자가 작성한 일기를 바탕으로 AI가 감정을 분석하고, 일기 내용을 대표하는 그림을 자동 생성해주는 AI 기반 그림일기 웹 서비스',
+    description: '사용자가 작성한 일기를 바탕으로 AI가 감정을 분석하고, 일기 내용을 대표하는 그림을 생성해주는 AI 기반 그림일기 웹 서비스',
     period: '',
     teamSize: '',
     keyFeatures: ['그림 일기 생성', '감정 분석', '캘린더 기록', '챗봇 코멘트'],
