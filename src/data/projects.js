@@ -11,7 +11,7 @@ export const projects = [
     responsibilities: ['ERD 설계', '챗봇 기능 구현', '일기 분석 프롬프트 작성','QA'],
     tags: ['React', 'Vite', 'FastAPI', 'PostgreSQL', 'LLM', 'OpenAI'],
     githubUrl: 'https://github.com/CHOI-HYUNGSEUNG/Drewary',
-    demoUrl: 'https://drawry-frontend.onrender.com/',
+    demoUrl: 'https://drewary-frontend.onrender.com/',
     imageUrl: `${import.meta.env.BASE_URL}projects/images/Drewary.png`,
     imageFit: 'contain',
     pdfUrl: `${import.meta.env.BASE_URL}projects/pdf_files/Drewary_report.pdf`,
