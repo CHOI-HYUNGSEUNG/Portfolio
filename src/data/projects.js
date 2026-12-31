@@ -14,7 +14,7 @@ export const projects = [
     demoUrl: 'https://drawry-frontend.onrender.com/',
     imageUrl: `${import.meta.env.BASE_URL}projects/images/Drewary.png`,
     imageFit: 'contain',
-    pdfUrl: '',
+    pdfUrl: '${import.meta.env.BASE_URL}projects/pdf_files/Drewary_report.pdf',
   },
   // 피부종양분석
   {
@@ -46,24 +46,15 @@ export const projects = [
   },
 
   {
-    title: '수치학습 기반 자세 인식 시스템',
+    title: '자세 인식 시스템', 
     type: '개인 프로젝트 · 2025',
-    description: '8가지의 자세를 수치학습 후 의자에 연결된 압력 센서를 통해 사용자의 자세를 인식하고 진동 및 LCD 피드백을 제공하는 프로그램.',
-    responsibilities: '',
-    tags: ['Python', 'DeepLearning', 'Arduino'],
-    githubUrl: '',
-    demoUrl: '',
-    pdfUrl: '',
-  },
-
-  {
-    title: '이미지 학습을 통한 의류 재질 분류 프로그램',
-    type: '개인 프로젝트 · 2025',
-    description: '다양한 재질을 가진 의류의 재질을 학습하여 판별하는 모델',
-    responsibilities: '',
-    tags: ['Python', 'Pytorch', 'DeepLearning'],
-    githubUrl: '',
-    demoUrl: '',
-    pdfUrl: '',
+    description: '압력 센서와 TensorFlow를 활용한 사용자 자세를 실시간 인식 및 교정 유도 시스템',
+    keyFeatures: ['압력 센서 기반 자세 인식','TensorFlow 기반 자세 분류','실시간 BLE 통신','자세 교정 알림'],
+    responsibilities: ['학습 데이터 수집 및 전처리','자세 분류 모델 설계 및 학습','Python과 Arduino 간 BLE 양방향 통신 구현','Arduino 기반 하드웨어 회로 설계 및 구현'],
+    tags: ['Python', 'Tensorflow', 'Arduino', 'BLE', 'SQLite'],
+    githubUrl: 'https://github.com/CHOI-HYUNGSEUNG/Posture_Recognize_System',
+    imageUrl: `${import.meta.env.BASE_URL}projects/images/Posture_System.png`,
+    imageFit: 'contain',
+    pdfUrl: `${import.meta.env.BASE_URL}projects/pdf_files/Posture_Recognize_report.pdf`,
   },
 ];
